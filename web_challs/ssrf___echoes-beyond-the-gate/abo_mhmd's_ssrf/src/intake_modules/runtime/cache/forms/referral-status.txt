@@ -1,0 +1,6 @@
+Northstar Care referral cache
+queue=partner-intake
+synced=manual
+status=available
+
+Open case totals are mirrored from the internal triage service every hour.

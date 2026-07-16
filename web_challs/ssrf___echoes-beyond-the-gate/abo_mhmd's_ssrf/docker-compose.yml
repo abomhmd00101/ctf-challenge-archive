@@ -1,0 +1,9 @@
+services:
+  ssrf_edited_by_codex:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ssrf_edited_by_codex
+    ports:
+      - "8081:80"
+    restart: unless-stopped

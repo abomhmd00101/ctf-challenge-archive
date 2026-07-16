@@ -1,0 +1,14 @@
+N0_ENTRY
+difficulty : easy 
+points : 300 
+
+Don't let AI solve it, it's easy .
+
+
+hint1 (pay 50 points): 
+
+ internal ip addresses
+
+
+hint2 (pay 50 points):
+🐷 + 🖊️= ?

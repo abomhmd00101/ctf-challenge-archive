@@ -1,0 +1,9 @@
+*
+!Dockerfile
+!docker-compose.yml
+!src
+!src/**
+!etc
+!etc/passwd
+!README.md
+!WRITEUP.md

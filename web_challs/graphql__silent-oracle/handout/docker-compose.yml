@@ -1,0 +1,9 @@
+services:
+  graphql-challenge:
+    build: .
+    container_name: graphql_challenge
+    ports:
+      - "5000:5000"
+    environment:
+      FLAG: "V01D{graphql_resolver_union_injection}"
+    restart: unless-stopped

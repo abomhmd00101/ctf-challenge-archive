@@ -1,0 +1,17 @@
+name: Shadow Directory
+category: Web
+difficulty: Medium
+author: local
+port: 5000
+flag: V01D{graphql_resolver_union_injection}
+description: |
+  A rushed internal employee directory was placed behind a GraphQL API.
+  The public schema looks small, but one resolver was written in a hurry.
+  Find the flag.
+files:
+  - Dockerfile
+  - docker-compose.yml
+  - app.py
+  - requirements.txt
+deployment:
+  docker_compose: docker compose up --build

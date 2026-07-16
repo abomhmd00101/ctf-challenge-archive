@@ -1,0 +1,5 @@
+Network contacts
+
+Cardiology desk: extension 4112
+Imaging desk: extension 4088
+Billing queue: billing-partners@example.internal

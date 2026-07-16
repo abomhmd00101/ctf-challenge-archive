@@ -1,0 +1,15 @@
+name: SecureVault Magic
+category: Web
+difficulty: Medium
+flag: V01D{magic_sha256_idor_admin_takeover}
+description: |
+  A legacy vault migrated from MD5 to SHA-256, but the login check still
+  trusts PHP loose comparison. Find a way in, then abuse a broken role
+  update object reference to reach the admin path.
+files:
+  - Dockerfile
+  - docker-compose.yml
+  - README.md
+  - WRITEUP.md
+deployment:
+  docker_compose: docker compose up --build

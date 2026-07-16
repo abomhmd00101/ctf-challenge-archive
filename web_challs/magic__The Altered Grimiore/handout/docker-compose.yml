@@ -1,0 +1,7 @@
+services:
+  magic-web:
+    build: .
+    container_name: edited_magic_web_chall
+    ports:
+      - "8080:80"
+    restart: unless-stopped
